@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReadingMind"
+  short_description: "下载并按主题归档论文，续编文件序号，更新 Excel 索引和 Zotero"
+  default_prompt: "请用 $reading-mind 下载这批文献，按主题归档，更新索引并同步 Zotero。"
